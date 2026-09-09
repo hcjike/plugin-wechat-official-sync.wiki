@@ -1,0 +1,1 @@
+[微信公众号同步插件配置指南](https://www.hcjike.com/archives/xUHK8JT1)
